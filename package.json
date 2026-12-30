@@ -1,0 +1,30 @@
+{
+  "name": "soreya-intelligence",
+  "version": "0.1.0",
+  "description": "Cited on-chain answers, side-by-side model comparison and an agent that only prepares unsigned transactions, for X Layer",
+  "type": "module",
+  "license": "UNLICENSED",
+  "homepage": "https://soreya.run",
+  "repository": "github:soreyalabs/soreya-intelligence",
+  "engines": { "node": ">=20" },
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": { "soreya-intelligence": "dist/cli.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0",
+    "soreya-indexer": "https://github.com/soreyalabs/soreya-indexer/releases/download/v0.1.0/soreya-indexer-0.1.0.tgz",
+    "viem": "^2.58.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.23.0",
+    "typescript": "^5"
+  }
+}
