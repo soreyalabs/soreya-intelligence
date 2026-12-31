@@ -8,6 +8,11 @@
   <a href="src/models.ts"><img src="https://img.shields.io/badge/Claude-Sonnet_5.5_and_Haiku_5.5-F5F5F5?style=flat-square&labelColor=171717" alt="Claude: Sonnet 5.5 and Haiku 5.5"></a>
 </p>
 
+**$SORE contract address on X Layer**
+
+```
+0xBE8BD43cF1258C0Eb0fFB162c68c2De209434d9f
+```
 
 The engines behind SOREYA's [AI Studio](https://soreya.run/studio), [Model Arena](https://soreya.run/arena) and [Onchain Agent](https://soreya.run/agent). Models read X Layer through [soreya-indexer](https://github.com/soreyalabs/soreya-indexer), cite every reading, and can prepare a transaction but never send one.
 
